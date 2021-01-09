@@ -14,7 +14,7 @@ Pharo 9 is in flux, and installation requirements change. This page will try to 
 The first time you launch an image, it will download a reasonable VM and run it.
 
 ## Linux
-The first time you launch an image, it will download an old VM that won't work, and run it. **You don't want to do this.** There are hints that this may soon be fixed, but right now there are two facts:
+The first time you launch an image, it will download an _old_ VM that _won't_ work, and run it. **You don't want to do this.** There are hints that this may soon be fixed, but right now there are two facts:
 1) Pharo 9 on Linux requires use of the headless VM.
 2) The launcher will not use the headless VM.
 
