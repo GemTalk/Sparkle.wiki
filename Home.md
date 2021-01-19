@@ -1,5 +1,5 @@
 # Resources for Sparkle Developers (and brave users).
 
-### Pharo 9 build currently known to be not-totally-broken: 1029
+### Pharo 9 build currently known to be not-totally-broken: 1053
 
 ### [[Pharo 9 installation hints]]
