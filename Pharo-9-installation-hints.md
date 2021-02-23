@@ -22,7 +22,7 @@ We can, however, trick the launcher into using a headless VM.
 ### Tricking the launcher
 The basic idea is to download a headless VM, but make the launcher think it's a headful VM so that the launcher is willing to use it.
 1. The launcher settings let you set a `VMs Directory`. `cd` to that directory.
-1. `mkdir 90-x64`
+1. `mkdir 90-x64` ... if the directory already exists, delete the contents of the directory and proceed.
 1. `cd 90-x64`
 1. `curl https://get.pharo.org/64/vmHeadless90 | bash` -- This will download a VM, unpack it in your current directory, and build some setup scripts.
 1. `mv pharo pharo-headless`
