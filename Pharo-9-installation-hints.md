@@ -1,5 +1,5 @@
 # Pharo 9 Installation hints
-Pharo 9 is in flux, and installation requirements change. This page will try to keep up with what is working.
+Pharo 9 is released, but you still need to follow this procedure to get a VM that works with the launcher on Linux.
 
 ## All platforms
 ### Using the launcher
