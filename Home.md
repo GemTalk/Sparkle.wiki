@@ -1,8 +1,6 @@
 # Current Pharo Build
 
-### Pharo 9 build currently known to be not-totally-broken:
-*  main branch: **1310**
-*  development branch: **1484**
-
+### Pharo 9 is now released, use the stable build
+*  which is build 1532
 
 ### [[Pharo 9 installation hints]]
